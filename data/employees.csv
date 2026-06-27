@@ -1,0 +1,17 @@
+Age,Salary,Experience,Department,Attrition
+25,3000,2,Sales,Yes
+30,4500,5,IT,No
+28,4000,3,HR,Yes
+35,7000,10,IT,No
+40,8000,15,Finance,No
+22,2800,1,Sales,Yes
+45,9000,20,Finance,No
+32,5200,7,HR,No
+27,3500,3,Sales,Yes
+38,7600,12,IT,No
+29,4100,4,HR,Yes
+41,8200,16,Finance,No
+26,3200,2,Sales,Yes
+36,6800,11,IT,No
+31,5000,6,HR,No
+43,8700,18,Finance,No
