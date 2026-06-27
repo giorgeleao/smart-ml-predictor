@@ -2,6 +2,9 @@ from sklearn.ensemble import RandomForestClassifier
 
 
 def treinar_modelo(X_train, y_train):
+    """
+    Treina um modelo Random Forest para classificação.
+    """
 
     modelo = RandomForestClassifier(
         n_estimators=100,

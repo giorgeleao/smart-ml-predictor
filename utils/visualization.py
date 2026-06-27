@@ -3,6 +3,9 @@ import plotly.express as px
 
 
 def grafico_importancia(modelo, colunas):
+    """
+    Cria o gráfico de importância das variáveis.
+    """
 
     importancia = pd.DataFrame({
         "Variável": colunas,
@@ -22,20 +25,35 @@ def grafico_importancia(modelo, colunas):
         title="Importância das Variáveis"
     )
 
+    fig.update_layout(
+        yaxis=dict(autorange="reversed")
+    )
+
     return fig
 
 
 def grafico_matriz_confusao(matriz):
+    """
+    Funciona para qualquer quantidade de classes.
+    """
+
+    quantidade_classes = len(matriz)
+
+    nomes = [
+        f"Classe {i}"
+        for i in range(quantidade_classes)
+    ]
 
     matriz_df = pd.DataFrame(
         matriz,
-        index=["Real 0", "Real 1"],
-        columns=["Previsto 0", "Previsto 1"]
+        index=nomes,
+        columns=nomes
     )
 
     fig = px.imshow(
         matriz_df,
         text_auto=True,
+        color_continuous_scale="Blues",
         title="Matriz de Confusão"
     )
 
